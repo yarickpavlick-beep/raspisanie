@@ -1,7 +1,7 @@
 {
  "group": "121",
- "updated": "2026-12-12T00:42:08+00:00",
- "source": null,
+ "updated": "2026-12-12T01:01:11+00:00",
+ "source": "https://spt-11.gosuslugi.ru/netcat_files/22/4/Raspisanie_zanyatiy_s_07.12.2026_po_11.12.2026.pdf",
  "days": [
   {
    "date": "2026-12-07",
@@ -238,5 +238,26 @@
    ]
   }
  ],
- "replacements": []
+ "replacements": [
+  {
+   "date": "2026-12-09",
+   "url": "https://spt-11.gosuslugi.ru/netcat_files/multifile/49/274/Zamena_zanyatiy_na_09.12.2026.pdf",
+   "extra": false
+  },
+  {
+   "date": "2026-12-10",
+   "url": "https://spt-11.gosuslugi.ru/netcat_files/multifile/49/274/Zamena_zanyatiy_na_10.12.2026.pdf",
+   "extra": false
+  },
+  {
+   "date": "2026-12-10",
+   "url": "https://spt-11.gosuslugi.ru/netcat_files/multifile/49/274/Zamena_zanyatiy_na_10.12.2026._dopolnitel_no.pdf",
+   "extra": true
+  },
+  {
+   "date": "2026-12-11",
+   "url": "https://spt-11.gosuslugi.ru/netcat_files/multifile/49/274/Zamena_zanyatiy_na_11.12.2026.pdf",
+   "extra": false
+  }
+ ]
 }
