@@ -1,32 +1,20 @@
 {
  "group": "121",
- "updated": "2026-12-12T01:01:11+00:00",
- "source": "https://spt-11.gosuslugi.ru/netcat_files/22/4/Raspisanie_zanyatiy_s_07.12.2026_po_11.12.2026.pdf",
+ "updated": "2026-12-13T01:24:42+00:00",
+ "source": "https://spt-11.gosuslugi.ru/netcat_files/22/4/Raspisanie_zanyatiy_s_14.12.2026_po_18.12.2026.pdf",
  "days": [
   {
-   "date": "2026-12-07",
+   "date": "2026-12-14",
    "weekday": "Понедельник",
    "lessons": [
     {
      "n": 0,
      "items": [
       {
-       "name": "Классный час",
+       "name": "Преподаватель",
        "pg": 0,
        "teacher": "",
-       "room": "2/207",
-       "selfstudy": false
-      }
-     ]
-    },
-    {
-     "n": 1,
-     "items": [
-      {
-       "name": "Биология",
-       "pg": 1,
-       "teacher": "Сенюкова М.Н.",
-       "room": "2/45",
+       "room": "",
        "selfstudy": false
       }
      ]
@@ -36,7 +24,7 @@
      "items": [
       {
        "name": "Литература",
-       "pg": 1,
+       "pg": 2,
        "teacher": "Михасева Л.В.",
        "room": "2/42",
        "selfstudy": false
@@ -44,22 +32,88 @@
      ]
     },
     {
-     "n": 6,
+     "n": 3,
      "items": [
       {
-       "name": "МДК 01.01",
+       "name": "Математика",
+       "pg": 2,
+       "teacher": "Тюфякова Н.Н.",
+       "room": "2/44",
+       "selfstudy": false
+      }
+     ]
+    },
+    {
+     "n": 4,
+     "items": [
+      {
+       "name": "Физика",
        "pg": 1,
-       "teacher": "Хватов А.А.",
-       "room": "",
-       "selfstudy": true
+       "teacher": "Размыслова А.А.",
+       "room": "117",
+       "selfstudy": false
       }
      ]
     }
    ]
   },
   {
-   "date": "2026-12-08",
+   "date": "2026-12-15",
    "weekday": "Вторник",
+   "lessons": [
+    {
+     "n": 1,
+     "items": [
+      {
+       "name": "Информатика",
+       "pg": 1,
+       "teacher": "Вишератина Ю.А.",
+       "room": "2/110",
+       "selfstudy": false
+      }
+     ]
+    },
+    {
+     "n": 2,
+     "items": [
+      {
+       "name": "Иностранный язык",
+       "pg": 1,
+       "teacher": "Голышева Д.А.",
+       "room": "2/15",
+       "selfstudy": false
+      }
+     ]
+    },
+    {
+     "n": 3,
+     "items": [
+      {
+       "name": "Основы телекоммуникаций",
+       "pg": 2,
+       "teacher": "Королев С.Г.",
+       "room": "2/211",
+       "selfstudy": false
+      }
+     ]
+    },
+    {
+     "n": 4,
+     "items": [
+      {
+       "name": "Основы финансовой грамотности",
+       "pg": 2,
+       "teacher": "Тюфякова Н.Н.",
+       "room": "2/44",
+       "selfstudy": false
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "date": "2026-12-16",
+   "weekday": "Среда",
    "lessons": [
     {
      "n": 1,
@@ -77,70 +131,16 @@
      "n": 2,
      "items": [
       {
-       "name": "Иностранный язык",
+       "name": "Основы безопасности и защиты Родины",
        "pg": 1,
-       "teacher": "Голышева Д.А.",
-       "room": "2/15",
+       "teacher": "Казарина В.С.",
+       "room": "401",
        "selfstudy": false
       }
      ]
     },
     {
      "n": 3,
-     "items": [
-      {
-       "name": "Математика",
-       "pg": 2,
-       "teacher": "Тюфякова Н.Н.",
-       "room": "2/44",
-       "selfstudy": false
-      }
-     ]
-    },
-    {
-     "n": 4,
-     "items": [
-      {
-       "name": "История",
-       "pg": 1,
-       "teacher": "Васильев В.А.",
-       "room": "2/26",
-       "selfstudy": false
-      }
-     ]
-    }
-   ]
-  },
-  {
-   "date": "2026-12-09",
-   "weekday": "Среда",
-   "lessons": [
-    {
-     "n": 1,
-     "items": [
-      {
-       "name": "Математика",
-       "pg": 2,
-       "teacher": "Тюфякова Н.Н.",
-       "room": "2/44",
-       "selfstudy": false
-      }
-     ]
-    },
-    {
-     "n": 2,
-     "items": [
-      {
-       "name": "Литература",
-       "pg": 2,
-       "teacher": "Михасева Л.В.",
-       "room": "2/42",
-       "selfstudy": false
-      }
-     ]
-    },
-    {
-     "n": 4,
      "items": [
       {
        "name": "Физическая культура",
@@ -150,33 +150,33 @@
        "selfstudy": false
       }
      ]
-    }
-   ]
-  },
-  {
-   "date": "2026-12-10",
-   "weekday": "Четверг",
-   "lessons": [
-    {
-     "n": 3,
-     "items": [
-      {
-       "name": "Основы телекоммуникаций",
-       "pg": 2,
-       "teacher": "Королев С.Г.",
-       "room": "2/12",
-       "selfstudy": false
-      }
-     ]
     },
     {
      "n": 4,
      "items": [
       {
-       "name": "Иностранный язык",
-       "pg": 1,
-       "teacher": "Голышева Д.А.",
-       "room": "2/15",
+       "name": "Математика",
+       "pg": 2,
+       "teacher": "Тюфякова Н.Н.",
+       "room": "2/44",
+       "selfstudy": false
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "date": "2026-12-17",
+   "weekday": "Четверг",
+   "lessons": [
+    {
+     "n": 4,
+     "items": [
+      {
+       "name": "Основы финансовой грамотности",
+       "pg": 2,
+       "teacher": "Тюфякова Н.Н.",
+       "room": "2/44",
        "selfstudy": false
       }
      ]
@@ -185,10 +185,10 @@
      "n": 5,
      "items": [
       {
-       "name": "История",
+       "name": "Биология",
        "pg": 1,
-       "teacher": "Васильев В.А.",
-       "room": "2/26",
+       "teacher": "Сенюкова М.Н.",
+       "room": "2/45",
        "selfstudy": false
       }
      ]
@@ -196,7 +196,7 @@
    ]
   },
   {
-   "date": "2026-12-11",
+   "date": "2026-12-18",
    "weekday": "Пятница",
    "lessons": [
     {
@@ -215,10 +215,10 @@
      "n": 2,
      "items": [
       {
-       "name": "Основы финансовой грамотности",
+       "name": "Основы телекоммуникаций",
        "pg": 2,
-       "teacher": "Тюфякова Н.Н.",
-       "room": "2/44",
+       "teacher": "Королев С.Г.",
+       "room": "2/211",
        "selfstudy": false
       }
      ]
@@ -227,10 +227,10 @@
      "n": 4,
      "items": [
       {
-       "name": "Информатика",
+       "name": "Биология",
        "pg": 1,
-       "teacher": "Вишератина Ю.А.",
-       "room": "2/110",
+       "teacher": "Сенюкова М.Н.",
+       "room": "2/45",
        "selfstudy": false
       }
      ]
@@ -238,26 +238,5 @@
    ]
   }
  ],
- "replacements": [
-  {
-   "date": "2026-12-09",
-   "url": "https://spt-11.gosuslugi.ru/netcat_files/multifile/49/274/Zamena_zanyatiy_na_09.12.2026.pdf",
-   "extra": false
-  },
-  {
-   "date": "2026-12-10",
-   "url": "https://spt-11.gosuslugi.ru/netcat_files/multifile/49/274/Zamena_zanyatiy_na_10.12.2026.pdf",
-   "extra": false
-  },
-  {
-   "date": "2026-12-10",
-   "url": "https://spt-11.gosuslugi.ru/netcat_files/multifile/49/274/Zamena_zanyatiy_na_10.12.2026._dopolnitel_no.pdf",
-   "extra": true
-  },
-  {
-   "date": "2026-12-11",
-   "url": "https://spt-11.gosuslugi.ru/netcat_files/multifile/49/274/Zamena_zanyatiy_na_11.12.2026.pdf",
-   "extra": false
-  }
- ]
+ "replacements": []
 }
