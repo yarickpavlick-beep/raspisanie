@@ -1,6 +1,6 @@
 {
  "group": "121",
- "updated": "2026-12-13T01:24:42+00:00",
+ "updated": "2026-12-14T13:41:48+00:00",
  "source": "https://spt-11.gosuslugi.ru/netcat_files/22/4/Raspisanie_zanyatiy_s_14.12.2026_po_18.12.2026.pdf",
  "days": [
   {
@@ -238,5 +238,11 @@
    ]
   }
  ],
- "replacements": []
+ "replacements": [
+  {
+   "date": "2026-12-15",
+   "url": "https://spt-11.gosuslugi.ru/netcat_files/multifile/49/274/Zamena_zanyatiy_na_15.12.2026.pdf",
+   "extra": false
+  }
+ ]
 }
